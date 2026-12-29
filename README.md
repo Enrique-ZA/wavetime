@@ -1,5 +1,8 @@
 # Wavetime: Local Tick Dynamics, General Relativity, Black Holes, Weave Coupling, and Cosmology Without a Time Dimension
 
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25770418.svg)](https://doi.org/10.5281/zenodo.25770418)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25770221.svg)](https://doi.org/10.5281/zenodo.25770221)
+
 Companion archive for **Enrique Nelson** (2026), containing the 31-page single-column preprint PDF, canonical manuscript source, reproducible vector figures, self-contained arXiv LaTeX source, standalone Lean 4 (`v4.36.0`) five-suite formalization, and complete four-kernel verification records.
 
 ## Repository Contents
