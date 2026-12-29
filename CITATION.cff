@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "Wavetime: Local Tick Dynamics, General Relativity, Black Holes, Weave Coupling, and Cosmology Without a Time Dimension"
+message: "If you use this preprint, Lean 4 formalization, or verification scripts, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Enrique
+    family-names: Nelson
+    email: enriquenelson@proton.me
+    orcid: 'https://orcid.org/0009-0003-2916-2513'
+abstract: >-
+  Preprint PDF, reproducible vector figures, self-contained arXiv LaTeX source,
+  and four-kernel-verified Lean 4 formalization (5 suites, 76 suite modules /
+  81 Lean files including 5 root import modules, 17,481 suite lines, 974 proved
+  theorems and lemmas, 313 definitions/structures/abbreviations/inductives,
+  778 #print axioms checks, 2,124 exported project declarations including 1,660
+  theorems inside a 68,056-declaration transitive closure verified across
+  Lean 4.36.0, nanoda 0.4.32, con-leche --verified, and con-ron --verified, with
+  zero sorry and strictly standard axioms).
+keywords:
+  - Wavetime
+  - local tick rate
+  - general relativity
+  - black-hole thermodynamics
+  - Hadamard transport
+  - ingoing Vaidya
+  - AMPS firewall
+  - membrane viscosity
+  - weave coupling
+  - cosmic birefringence
+  - kinematic backreaction
+  - Lean 4 formal verification
+license: MIT
+repository-code: "https://github.com/Enrique-ZA/wavetime"
+version: v1.0.0
+date-released: '2026-12-28'

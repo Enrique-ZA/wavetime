@@ -1,0 +1,23 @@
+con-ron from leanprover/lean4:v4.36.0 (--verified)
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 65815 fold records — 65807 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=3.536s (parse 3.536s)
+con-ron: install 0/65815 basis t=3.536s
+con-ron: install 10000/65815 def OrderSupSet.chooseBot t=8.429s
+con-ron: install 20000/65815 thm _private.Mathlib.Data.Finset.Insert.0.Finset.forall_mem_cons._proof_1_1 t=12.139s
+con-ron: install 30000/65815 thm _private.Mathlib.Logic.Encodable.Basic.0.Encodable.decode₂_ne_none_iff._simp_1_3 t=16.176s
+con-ron: install 40000/65815 def _private.Mathlib.Data.Set.Image.0.Set.image_inter_on.match_1_1 t=19.948s
+con-ron: install 50000/65815 thm IsComplete.nonempty_iInter_of_nonempty_biInter t=23.553s
+con-ron: install 60000/65815 def IsLocalizedModule.Away t=29.057s
+con-ron: install done: 65815/65815 declarations installed, 64718 checks pending t=31.860s (install 28.324s)
+con-ron: check 10000/64718 theorem Mathlib.Meta.Positivity.pos_of_isNat t=33.992s
+con-ron: check 20000/64718 theorem HasFTaylorSeriesUpToOn.of_le t=37.013s
+con-ron: check 30000/64718 theorem Filter.not_eventually._simp_1 t=42.543s
+con-ron: check 40000/64718 theorem Filter.exists_seq_antitone_tendsto_atTop_atBot t=48.612s
+con-ron: check 50000/64718 theorem BoxIntegral.Prepartition.ofWithBot._proof_4 t=57.099s
+con-ron: check 60000/64718 theorem dist_midpoint_midpoint_le' t=72.963s
+con-ron: check done: 64718/64718 t=77.645s (check 45.785s)
+con-ron: done: parse 3.536s, install 28.324s, check 45.785s, 6 workers t=77.645s
+con-ron: accepted 65785 declarations (--verified)
+con-ron: environment: 69107 constants from 65815 fold records (8 built-in prelude records, 8 stream copies of them dropped)
+wall 78.64 s, max RSS 1617168 KiB
+exit=0

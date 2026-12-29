@@ -1,0 +1,27 @@
+{
+ "export": "wavetime.ndjson",
+ "export_bytes": 552218630,
+ "declarations": 68056,
+ "by_kind": {
+  "inductive": 1079,
+  "ctor": 1186,
+  "rec": 1081,
+  "def": 12537,
+  "thm": 52164,
+  "axiom": 3,
+  "quot": 4,
+  "opaque": 2
+ },
+ "axioms": [
+  "Classical.choice",
+  "Quot.sound",
+  "propext"
+ ],
+ "unsafe_or_partial": [],
+ "project_declarations": 2124,
+ "project_theorems": 1660,
+ "cited_declarations": 791,
+ "cited_unresolved": [],
+ "sorry_axiom_present": false,
+ "native_decide_axiom_present": false
+}

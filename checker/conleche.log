@@ -1,0 +1,23 @@
+con-leche from leanprover/lean4:v4.36.0 (--verified)
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: parse done: 65815 fold records — 65807 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=5.1s (parse 5.1s)
+con-leche: install 0/65815 basis block ConLeche.BasisKind.eqK t=5.1s
+con-leche: install 10000/65815 def OrderSupSet.chooseBot t=9.5s
+con-leche: install 20000/65815 theorem _private.Mathlib.Data.Finset.Insert.0.Finset.forall_mem_cons._proof_1_1 t=11.2s
+con-leche: install 30000/65815 theorem _private.Mathlib.Logic.Encodable.Basic.0.Encodable.decode₂_ne_none_iff._simp_1_3 t=13.0s
+con-leche: install 40000/65815 def _private.Mathlib.Data.Set.Image.0.Set.image_inter_on.match_1_1 t=14.7s
+con-leche: install 50000/65815 theorem IsComplete.nonempty_iInter_of_nonempty_biInter t=16.3s
+con-leche: install 60000/65815 def IsLocalizedModule.Away t=19.3s
+con-leche: install done: 65815/65815 declarations installed, 64718 checks pending t=20.3s (install 15.2s)
+con-leche: check 10000/64718 theorem Mathlib.Meta.Positivity.pos_of_isNat t=22.8s
+con-leche: check 20000/64718 definition Nat.instConditionallyCompleteLinearOrderBot t=25.9s
+con-leche: check 30000/64718 theorem Filter.eventually_iff_seq_eventually t=31.1s
+con-leche: check 40000/64718 theorem AddLECancellable.tsub_tsub_cancel_of_le t=37.0s
+con-leche: check 50000/64718 definition BoxIntegral.Prepartition.restrict t=44.8s
+con-leche: check 60000/64718 theorem Topology.IsInducing.regularSpace t=61.9s
+con-leche: check done: 64718/64718 t=66.5s (check 46.2s)
+con-leche: done: parse 5.1s, install 15.2s, check 46.2s, 6 workers t=66.5s
+con-leche: environment: 69107 constants from 65815 fold records (8 built-in prelude records, 8 stream copies of them dropped)
+con-leche: accepted 65785 declarations (--verified)
+wall 66.71 s, max RSS 864836 KiB
+exit=0

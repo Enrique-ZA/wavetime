@@ -1,0 +1,21 @@
+leanchecker-paranoid from leanprover/lean4:v4.36.0
+--- Wavetime ---
+Command exited with non-zero status 143
+wall 23.82 s, max RSS 12825800 KiB
+Wavetime exit=143
+--- WavetimeGR ---
+Command exited with non-zero status 143
+wall 15.58 s, max RSS 12992108 KiB
+WavetimeGR exit=143
+--- WavetimeBH ---
+Command exited with non-zero status 143
+wall 14.77 s, max RSS 12911448 KiB
+WavetimeBH exit=143
+--- WavetimeBHNovel ---
+Command exited with non-zero status 143
+wall 13.96 s, max RSS 13120760 KiB
+WavetimeBHNovel exit=143
+--- WavetimeLightspeed ---
+Command exited with non-zero status 143
+wall 13.30 s, max RSS 13264292 KiB
+WavetimeLightspeed exit=143
